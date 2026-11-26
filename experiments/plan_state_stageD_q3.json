@@ -1,5 +1,5 @@
 {
- "best": "exp_Q000_baseline",
+ "best": "exp_Q009_no_scaffold",
  "done": [
   "exp_Q000_baseline",
   "exp_Q001_f2p_binary",
@@ -8,6 +8,11 @@
   "exp_Q004_p2p_strong",
   "exp_Q005_p2p_tolerant",
   "exp_Q006_rule_only",
-  "exp_Q007_rubric_heavy"
+  "exp_Q007_rubric_heavy",
+  "exp_Q008_rusca",
+  "exp_Q009_no_scaffold",
+  "exp_Q010_additive_nogate",
+  "exp_Q011_ddca",
+  "exp_Q012_parser_baseline"
  ]
 }

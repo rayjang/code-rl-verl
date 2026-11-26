@@ -1,0 +1,96 @@
+== 2026-09-06T22:56:11+09:00
+Mem:            1007          91         852          44         113         916
+    PID   RSS COMMAND
+1317538 4839924 VLLM::Worker_TP
+1317539 4830844 VLLM::Worker_TP
+1280658 1230936 vllm
+1317375 980488 VLLM::EngineCor
+ 588079 590116 sssd_be
+ 588080 367360 sssd_nss
+1338534 306668 litellm
+  84732 62260 dcgm-exporter
+ 661917 60520 nv-hostengine
+   2143 54728 systemd-journal
+1280652 30112 slurmstepd
+1280479 30104 slurmstepd
+ 302629 29600 slurmstepd
+== 2026-09-06T22:56:32+09:00
+Mem:            1007         101         841          44         113         905
+    PID   RSS COMMAND
+1317538 4839924 VLLM::Worker_TP
+1317539 4830844 VLLM::Worker_TP
+1280658 1230936 vllm
+ 302988 1001816 gcs_server
+1317375 980488 VLLM::EngineCor
+ 302843 909416 python
+ 588079 590116 sssd_be
+ 309109 562824 ray::IDLE
+ 303662 384264 raylet
+ 588080 367360 sssd_nss
+ 303222 322200 ray-dashboard-R
+ 303155 314320 python
+1338534 306668 litellm
+== 2026-09-06T22:56:52+09:00
+Mem:            1007         105         837          44         113         901
+    PID   RSS COMMAND
+1317538 4839924 VLLM::Worker_TP
+1317539 4830844 VLLM::Worker_TP
+1280658 1230936 vllm
+ 310232 1152636 ray::TaskRunner
+ 309109 1039456 ray::TaskRunner
+ 302988 1007740 gcs_server
+1317375 980488 VLLM::EngineCor
+ 302843 909416 python
+ 310236 777032 ray::TaskRunner
+ 309478 606952 ray::SimpleStor
+ 309477 604880 ray::SimpleStor
+ 309482 602956 ray::SimpleStor
+ 309481 602564 ray::SimpleStor
+== 2026-09-06T22:57:12+09:00
+Mem:            1007         105         837          44         113         901
+    PID   RSS COMMAND
+1317538 4839924 VLLM::Worker_TP
+1317539 4830844 VLLM::Worker_TP
+1280658 1230936 vllm
+ 310232 1120484 ray::TaskRunner
+ 309109 1039456 ray::TaskRunner
+ 302988 1010572 gcs_server
+1317375 981256 VLLM::EngineCor
+ 302843 909416 python
+ 310236 777032 ray::TaskRunner
+ 309478 606952 ray::SimpleStor
+ 309477 604880 ray::SimpleStor
+ 309482 602956 ray::SimpleStor
+ 309481 602564 ray::SimpleStor
+== 2026-09-06T22:57:32+09:00
+Mem:            1007         105         837          44         113         902
+    PID   RSS COMMAND
+1317538 4839924 VLLM::Worker_TP
+1317539 4830844 VLLM::Worker_TP
+1280658 1230936 vllm
+ 309109 1039456 ray::TaskRunner
+ 302988 1013436 gcs_server
+1317375 981256 VLLM::EngineCor
+ 302843 909416 python
+ 309478 606952 ray::SimpleStor
+ 309477 604880 ray::SimpleStor
+ 309482 602956 ray::SimpleStor
+ 309481 602564 ray::SimpleStor
+ 309483 602356 ray::SimpleStor
+ 309306 602012 ray::TransferQu
+== 2026-09-06T22:57:52+09:00
+Mem:            1007         107         835          44         113         900
+    PID   RSS COMMAND
+1317538 4839924 VLLM::Worker_TP
+1317539 4830844 VLLM::Worker_TP
+1280658 1230936 vllm
+ 309109 1048128 ray::TaskRunner
+ 302988 1016352 gcs_server
+1317375 981256 VLLM::EngineCor
+ 302843 909416 python
+ 311444 641180 ray::IDLE
+ 311442 626860 ray::IDLE
+ 311440 626132 ray::IDLE
+ 311443 625620 ray::IDLE
+ 311441 624824 ray::IDLE
+ 311439 621172 ray::IDLE

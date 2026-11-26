@@ -1,0 +1,144 @@
+== 2026-09-06T22:53:13+09:00
+Mem:            1007          91         852          44         113         916
+    PID   RSS COMMAND
+1317538 4839340 VLLM::Worker_TP
+1317539 4830352 VLLM::Worker_TP
+1280658 1230396 vllm
+1317375 979720 VLLM::EngineCor
+ 588079 590116 sssd_be
+ 588080 367360 sssd_nss
+1338534 306668 litellm
+  84732 62260 dcgm-exporter
+ 661917 60520 nv-hostengine
+   2143 54728 systemd-journal
+1280652 30112 slurmstepd
+1280479 30104 slurmstepd
+ 289789 29628 slurmstepd
+== 2026-09-06T22:53:33+09:00
+Mem:            1007          91         851          44         113         915
+    PID   RSS COMMAND
+1317538 4839340 VLLM::Worker_TP
+1317539 4830352 VLLM::Worker_TP
+1280658 1230396 vllm
+1317375 979720 VLLM::EngineCor
+ 292097 776892 python
+ 588079 590116 sssd_be
+ 588080 367360 sssd_nss
+1338534 306668 litellm
+  84732 62260 dcgm-exporter
+ 661917 60520 nv-hostengine
+   2143 54728 systemd-journal
+1280652 30112 slurmstepd
+1280479 30104 slurmstepd
+== 2026-09-06T22:53:53+09:00
+Mem:            1007          92         851          44         113         915
+    PID   RSS COMMAND
+1317538 4839340 VLLM::Worker_TP
+1317539 4830352 VLLM::Worker_TP
+1280658 1230396 vllm
+1317375 979720 VLLM::EngineCor
+ 292097 867444 python
+ 588079 590116 sssd_be
+ 588080 367360 sssd_nss
+1338534 306668 litellm
+  84732 62260 dcgm-exporter
+ 661917 60520 nv-hostengine
+   2143 54728 systemd-journal
+1280652 30112 slurmstepd
+1280479 30104 slurmstepd
+== 2026-09-06T22:54:13+09:00
+Mem:            1007          98         845          44         113         909
+    PID   RSS COMMAND
+1317538 4839340 VLLM::Worker_TP
+1317539 4830352 VLLM::Worker_TP
+1280658 1230396 vllm
+ 292694 999644 gcs_server
+1317375 979720 VLLM::EngineCor
+ 292097 900616 python
+ 588079 590116 sssd_be
+ 588080 367360 sssd_nss
+ 292931 309808 ray-dashboard-R
+ 292862 308988 python
+1338534 306668 litellm
+ 292930 298280 ray-dashboard-N
+ 292928 287996 ray-dashboard-E
+== 2026-09-06T22:54:33+09:00
+Mem:            1007         104         838          44         113         902
+    PID   RSS COMMAND
+1317538 4839340 VLLM::Worker_TP
+1317539 4830352 VLLM::Worker_TP
+1280658 1230396 vllm
+ 292694 1009468 gcs_server
+1317375 979720 VLLM::EngineCor
+ 292097 908984 python
+ 298818 794604 ray::TaskRunner
+ 299314 597024 ray::TransferQu
+ 588079 590116 sssd_be
+ 299392 555336 ray::IDLE
+ 299387 554360 ray::IDLE
+ 299388 553280 ray::IDLE
+ 299385 553016 ray::IDLE
+== 2026-09-06T22:54:53+09:00
+Mem:            1007         105         837          44         113         901
+    PID   RSS COMMAND
+1317538 4839340 VLLM::Worker_TP
+1317539 4830352 VLLM::Worker_TP
+1280658 1230396 vllm
+ 300038 1145032 ray::TaskRunner
+ 298818 1034028 ray::TaskRunner
+ 292694 1013204 gcs_server
+1317375 979720 VLLM::EngineCor
+ 292097 909752 python
+ 300043 778368 ray::TaskRunner
+ 299392 601152 ray::SimpleStor
+ 299387 599768 ray::SimpleStor
+ 299388 599416 ray::SimpleStor
+ 299390 598348 ray::SimpleStor
+== 2026-09-06T22:55:13+09:00
+Mem:            1007         105         837          44         113         901
+    PID   RSS COMMAND
+1317538 4839924 VLLM::Worker_TP
+1317539 4830844 VLLM::Worker_TP
+1280658 1230936 vllm
+ 300038 1148812 ray::TaskRunner
+ 298818 1034028 ray::TaskRunner
+ 292694 1018036 gcs_server
+1317375 980488 VLLM::EngineCor
+ 292097 909752 python
+ 300043 778368 ray::TaskRunner
+ 299392 601152 ray::SimpleStor
+ 299387 599768 ray::SimpleStor
+ 299388 599416 ray::SimpleStor
+ 299390 598348 ray::SimpleStor
+== 2026-09-06T22:55:33+09:00
+Mem:            1007         105         837          44         113         901
+    PID   RSS COMMAND
+1317538 4839924 VLLM::Worker_TP
+1317539 4830844 VLLM::Worker_TP
+1280658 1230936 vllm
+ 298818 1037448 ray::TaskRunner
+ 292694 1021876 gcs_server
+ 301222 1013400 ray::TaskRunner
+1317375 980488 VLLM::EngineCor
+ 292097 909752 python
+ 301226 834220 ray::TaskRunner
+ 299392 601152 ray::SimpleStor
+ 299387 599768 ray::SimpleStor
+ 299388 599416 ray::SimpleStor
+ 299390 598348 ray::SimpleStor
+== 2026-09-06T22:55:53+09:00
+Mem:            1007         109         834          44         113         898
+    PID   RSS COMMAND
+1317538 4839924 VLLM::Worker_TP
+1317539 4830844 VLLM::Worker_TP
+1280658 1230936 vllm
+ 298818 1042056 ray::TaskRunner
+ 292694 1022548 gcs_server
+1317375 980488 VLLM::EngineCor
+ 301449 959524 ray::WorkerDict
+ 301445 957124 ray::WorkerDict
+ 301450 957040 ray::WorkerDict
+ 301446 956844 ray::WorkerDict
+ 301447 954752 ray::WorkerDict
+ 301448 954504 ray::WorkerDict
+ 292097 909752 python
