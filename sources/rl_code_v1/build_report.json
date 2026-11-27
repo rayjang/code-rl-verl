@@ -1,0 +1,18 @@
+{
+  "core": {
+    "t15_code_swesmith": 751,
+    "t15_code_unittest": 5927,
+    "t15_code_r2e": 120
+  },
+  "extended_gold": {
+    "ok": 16464,
+    "gold_fails": 1045
+  },
+  "extended_kept": 16464,
+  "parquet": {
+    "t15_code_rl_core_train": 6516,
+    "t15_code_rl_core_val": 162,
+    "t15_code_rl_extended_train": 16464
+  },
+  "total_instances": 23142
+}

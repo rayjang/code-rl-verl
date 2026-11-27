@@ -1,0 +1,58 @@
+Bootstrap: docker
+From: python:3.11-slim-bookworm
+
+# 단위테스트 트랙(t15_unittest_impl) 실행 이미지 — 6,158 인스턴스 전부가 이 하나로 돈다.
+# SWE 트랙과 달리 저장소별 이미지가 필요 없다.
+#
+#   apptainer build t15_unittest.sif unittest.def
+#   apptainer exec --net --network=none --containall --writable-tmpfs \
+#       --bind $PWD/rl_v1:/rl:ro t15_unittest.sif \
+#       python /rl/reward/unittest_exec.py
+#
+# 격리는 이 이미지가 아니라 **실행 옵션**이 만든다:
+#   --net --network=none  네트워크 차단 (테스트가 외부를 못 부르게)
+#   --containall          호스트 $HOME·env 상속 차단
+#   --writable-tmpfs      rootfs 는 읽기전용, 쓰기는 tmpfs 로
+# 옵션 없이 돌리면 격리가 사실상 없다.
+
+%files
+    requirements.unittest.txt /opt/requirements.txt
+
+%post
+    set -eu
+    export DEBIAN_FRONTEND=noninteractive
+    apt-get update
+    apt-get install -y --no-install-recommends ca-certificates
+    rm -rf /var/lib/apt/lists/*
+
+    pip install --no-cache-dir --upgrade pip
+    pip install --no-cache-dir -r /opt/requirements.txt
+
+    # 채점 재현성: 바이트코드·해시시드·스레드 수 고정
+    mkdir -p /work
+    chmod 1777 /work
+
+%environment
+    export PYTHONDONTWRITEBYTECODE=1
+    export PYTHONHASHSEED=0
+    export PYTHONUNBUFFERED=1
+    export OMP_NUM_THREADS=1
+    export OPENBLAS_NUM_THREADS=1
+    export MKL_NUM_THREADS=1
+    # 이미지에 설치된 서드파티 pytest 플러그인이 채점에 끼어들지 못하게 한다.
+    # 깨진 플러그인 하나가 pytest 를 기동 단계에서 죽이면 전 롤아웃이 조용히 0점이 된다.
+    export PYTEST_DISABLE_PLUGIN_AUTOLOAD=1
+    export TMPDIR=/work
+
+%runscript
+    exec python "$@"
+
+%test
+    python -c "import sys; assert sys.version_info[:2]==(3,11), sys.version"
+    python -m pytest --version
+    python -c "import numpy, sympy; print('deps ok')"
+
+%labels
+    Track t15_code_unittest
+    Purpose RL execution scoring sandbox
+    Python 3.11

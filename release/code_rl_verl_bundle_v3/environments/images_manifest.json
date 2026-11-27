@@ -1,0 +1,140 @@
+{
+  "images": [
+    {
+      "image": "jyangballin/swesmith.x86_64.agronholm_1776_exceptiongroup.0b4f4937",
+      "status": "ok",
+      "layers": 12,
+      "compressed_bytes": 1323501621,
+      "digest": "sha256:f4a8e972191e63c56d197eb1e6674fd6b30a8d410ba98aa96f5bcc7097291735"
+    },
+    {
+      "image": "jyangballin/swesmith.x86_64.agronholm_1776_typeguard.b6a7e438",
+      "status": "ok",
+      "layers": 12,
+      "compressed_bytes": 1401687800,
+      "digest": "sha256:0d9c7d256a3a28ac2e16898be471df03bbeb4b66e6c63a5a1b7e796f31b35c56"
+    },
+    {
+      "image": "jyangballin/swesmith.x86_64.bottlepy_1776_bottle.a8dfef30",
+      "status": "ok",
+      "layers": 12,
+      "compressed_bytes": 1377135112,
+      "digest": "sha256:856d718b143c904da9d74d0fafcb10c92c928587f3d586f7f1a6195ff44011e4"
+    },
+    {
+      "image": "jyangballin/swesmith.x86_64.cantools_1776_cantools.0c6a7871",
+      "status": "ok",
+      "layers": 12,
+      "compressed_bytes": 1471640179,
+      "digest": "sha256:1e631be5f6198502f1b68c5c27a6b9adcdf9fda3912e8419ebd9d3c488c60261"
+    },
+    {
+      "image": "jyangballin/swesmith.x86_64.cknd_1776_stackprinter.219fcc52",
+      "status": "ok",
+      "layers": 12,
+      "compressed_bytes": 1298522758,
+      "digest": "sha256:d9e850c047b2555c62b1105db939c00d298f90985a1516dd75839fc7d7247de8"
+    },
+    {
+      "image": "jyangballin/swesmith.x86_64.cog-creators_1776_red-discordbot.33e0eac7",
+      "status": "ok",
+      "layers": 12,
+      "compressed_bytes": 1446959811,
+      "digest": "sha256:efe749af7b4d7d94b9be35e44db302b1f28f6ba0d476e15efed5e75c1eed7304"
+    },
+    {
+      "image": "jyangballin/swesmith.x86_64.jaraco_1776_inflect.c079a96a",
+      "status": "ok",
+      "layers": 12,
+      "compressed_bytes": 1263705238,
+      "digest": "sha256:f8aad0fcab3342cb5c6e70e98a1f3dcd7372c3ae250bb931562f69ad3dc88a57"
+    },
+    {
+      "image": "jyangballin/swesmith.x86_64.jd_1776_tenacity.0d40e76f",
+      "status": "ok",
+      "layers": 12,
+      "compressed_bytes": 1364413909,
+      "digest": "sha256:7ec64b27cf6489d4f12f21ccdaad72f93f0949ec7862509824d3083177cc1b98"
+    },
+    {
+      "image": "jyangballin/swesmith.x86_64.joke2k_1776_faker.8b401a7d",
+      "status": "ok",
+      "layers": 12,
+      "compressed_bytes": 1372741744,
+      "digest": "sha256:51aa0de3849b3c9fea7d2e78fc154982fe73d56ecc9a9e9d3ef67b1313ee214c"
+    },
+    {
+      "image": "jyangballin/swesmith.x86_64.knio_1776_dominate.9082227e",
+      "status": "ok",
+      "layers": 12,
+      "compressed_bytes": 1323112202,
+      "digest": "sha256:9bbd3fae4f84f00619ddf7a701cb9ead970dc1b8c0bc966ee54acd1e56fdbae3"
+    },
+    {
+      "image": "jyangballin/swesmith.x86_64.luozhouyang_1776_python-string-similarity.115acaac",
+      "status": "ok",
+      "layers": 12,
+      "compressed_bytes": 1321383398,
+      "digest": "sha256:5688f1ecdc59b2047b0a33f4b2c2d607ebcac11d65e6324e240a353342e80af1"
+    },
+    {
+      "image": "jyangballin/swesmith.x86_64.mahmoud_1776_boltons.3bfcfdd0",
+      "status": "ok",
+      "layers": 12,
+      "compressed_bytes": 1335134523,
+      "digest": "sha256:a68ab43647615a839c6380ec3cde579cd59686c26cf269e73f63d1a782fafae1"
+    },
+    {
+      "image": "jyangballin/swesmith.x86_64.oauthlib_1776_oauthlib.1fd52536",
+      "status": "ok",
+      "layers": 12,
+      "compressed_bytes": 1336026495,
+      "digest": "sha256:fb7e947b29f9c1cfb58245f9f290e072827e577225469648e53139580d2471c9"
+    },
+    {
+      "image": "jyangballin/swesmith.x86_64.pdfminer_1776_pdfminer.six.1a8bd2f7",
+      "status": "ok",
+      "layers": 12,
+      "compressed_bytes": 1466822017,
+      "digest": "sha256:0a5ac4a2d298d858c7f8a683c094b1801aa158115e0539f91b7c687c85bf4e99"
+    },
+    {
+      "image": "jyangballin/swesmith.x86_64.pudo_1776_dataset.5c2dc8d3",
+      "status": "ok",
+      "layers": 12,
+      "compressed_bytes": 1330520641,
+      "digest": "sha256:404e47d62196f9f4c53985a81a5974a2e50169fcc8820efd5db2737488fa2cd1"
+    },
+    {
+      "image": "jyangballin/swesmith.x86_64.pycqa_1776_flake8.cf1542ce",
+      "status": "ok",
+      "layers": 12,
+      "compressed_bytes": 1333987047,
+      "digest": "sha256:e50f1a96c54f65a93d9784b398c074a96d2e83d8c3bcd72342347fffd48a8377"
+    },
+    {
+      "image": "jyangballin/swesmith.x86_64.pygments_1776_pygments.27649ebb",
+      "status": "ok",
+      "layers": 12,
+      "compressed_bytes": 1346657927,
+      "digest": "sha256:ba403c3f4f52fb6ed76c0809b541f2a78ff7147a978a665c962ae11313002dd9"
+    },
+    {
+      "image": "jyangballin/swesmith.x86_64.pyupio_1776_safety.7654596b",
+      "status": "ok",
+      "layers": 12,
+      "compressed_bytes": 1356963001,
+      "digest": "sha256:0f4897839505b9256c4fca5cf4ec0b1d28d2517015d089e4ab8008d529d282ac"
+    },
+    {
+      "image": "jyangballin/swesmith.x86_64.suor_1776_funcy.207a7810",
+      "status": "ok",
+      "layers": 12,
+      "compressed_bytes": 1321996006,
+      "digest": "sha256:cff3ac9dcd54338c8413ca3b84e4a4826ed82b0a519c432e642f2680ee24589a"
+    }
+  ],
+  "verified": 19,
+  "total": 19,
+  "compressed_total_bytes": 25792911429
+}

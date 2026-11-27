@@ -1,0 +1,835 @@
+{
+ "t15_code_swesmith_rows": [
+  751,
+  751
+ ],
+ "t15_code_swesmith_unique": [
+  true,
+  true
+ ],
+ "t15_code_swesmith_same_order": true,
+ "t15_code_swesmith_full_keys": [
+  "instance_id",
+  "problem_statement",
+  "problem_statement_ko",
+  "gold_patch",
+  "patch_direction",
+  "FAIL_TO_PASS",
+  "PASS_TO_PASS",
+  "image_name",
+  "repo",
+  "exec_backend",
+  "buggy_files"
+ ],
+ "t15_code_swesmith_learn_keys": [
+  "instance_id",
+  "repo",
+  "image_name",
+  "sif",
+  "exec_backend",
+  "p_hat",
+  "p_hat_source",
+  "difficulty_0_10",
+  "difficulty_band",
+  "difficulty_model",
+  "judge_difficulty",
+  "judge_verdict",
+  "quality",
+  "n_f2p",
+  "n_p2p",
+  "context_bucket",
+  "num_patched_files",
+  "track",
+  "data_source",
+  "ability",
+  "context_mode",
+  "subset"
+ ],
+ "t15_code_unittest_rows": [
+  5927,
+  5927
+ ],
+ "t15_code_unittest_unique": [
+  true,
+  true
+ ],
+ "t15_code_unittest_same_order": true,
+ "t15_code_unittest_full_keys": [
+  "instance_id",
+  "statement",
+  "instruction",
+  "harness",
+  "entry_point",
+  "tests",
+  "reference_solution",
+  "time_limit_s",
+  "memory_mb"
+ ],
+ "t15_code_unittest_learn_keys": [
+  "instance_id",
+  "exec_backend",
+  "harness",
+  "entry_point",
+  "lang",
+  "p_hat",
+  "p_hat_source",
+  "difficulty_0_10",
+  "difficulty_band",
+  "difficulty_model",
+  "n_tests",
+  "has_reference",
+  "time_limit_s",
+  "memory_mb",
+  "track",
+  "data_source",
+  "ability",
+  "context_mode",
+  "upstream",
+  "subset"
+ ],
+ "t15_code_unittest_ext_rows": [
+  16464,
+  16464
+ ],
+ "t15_code_unittest_ext_unique": [
+  true,
+  true
+ ],
+ "t15_code_unittest_ext_same_order": true,
+ "t15_code_unittest_ext_full_keys": [
+  "instance_id",
+  "statement",
+  "instruction",
+  "harness",
+  "entry_point",
+  "tests",
+  "reference_solution",
+  "time_limit_s",
+  "memory_mb"
+ ],
+ "t15_code_unittest_ext_learn_keys": [
+  "instance_id",
+  "exec_backend",
+  "harness",
+  "entry_point",
+  "lang",
+  "p_hat",
+  "p_hat_source",
+  "difficulty_0_10",
+  "difficulty_band",
+  "difficulty_model",
+  "n_tests",
+  "has_reference",
+  "time_limit_s",
+  "memory_mb",
+  "track",
+  "data_source",
+  "ability",
+  "context_mode",
+  "upstream",
+  "subset"
+ ],
+ "t15_code_r2e_rows": [
+  120,
+  120
+ ],
+ "t15_code_r2e_unique": [
+  true,
+  true
+ ],
+ "t15_code_r2e_same_order": true,
+ "t15_code_r2e_full_keys": [
+  "instance_id",
+  "problem_statement",
+  "problem_statement_ko",
+  "gold_patch",
+  "patch_direction",
+  "FAIL_TO_PASS",
+  "PASS_TO_PASS",
+  "image_name",
+  "repo",
+  "exec_backend",
+  "buggy_files"
+ ],
+ "t15_code_r2e_learn_keys": [
+  "instance_id",
+  "repo",
+  "image_name",
+  "sif",
+  "exec_backend",
+  "p_hat",
+  "p_hat_source",
+  "difficulty_0_10",
+  "difficulty_band",
+  "difficulty_model",
+  "judge_difficulty",
+  "judge_verdict",
+  "quality",
+  "n_f2p",
+  "n_p2p",
+  "context_bucket",
+  "num_patched_files",
+  "track",
+  "data_source",
+  "ability",
+  "context_mode",
+  "subset"
+ ],
+ "cross_overlap": {
+  "t15_code_swesmith&t15_code_unittest": 0,
+  "t15_code_swesmith&t15_code_unittest_ext": 0,
+  "t15_code_swesmith&t15_code_r2e": 0,
+  "t15_code_unittest&t15_code_unittest_ext": 0,
+  "t15_code_unittest&t15_code_r2e": 0,
+  "t15_code_unittest_ext&t15_code_r2e": 0
+ },
+ "swe_repos": 19,
+ "swe_images": 19,
+ "swe_repo_image_1to1": 19,
+ "swe_per_repo": {
+  "pdfminer__pdfminer.six.1a8bd2f7": 40,
+  "jd__tenacity.0d40e76f": 40,
+  "Knio__dominate.9082227e": 40,
+  "luozhouyang__python-string-similarity.115acaac": 40,
+  "cantools__cantools.0c6a7871": 32,
+  "agronholm__typeguard.b6a7e438": 40,
+  "Cog-Creators__Red-DiscordBot.33e0eac7": 40,
+  "PyCQA__flake8.cf1542ce": 40,
+  "bottlepy__bottle.a8dfef30": 39,
+  "pudo__dataset.5c2dc8d3": 40,
+  "pygments__pygments.27649ebb": 40,
+  "joke2k__faker.8b401a7d": 40,
+  "mahmoud__boltons.3bfcfdd0": 40,
+  "pyupio__safety.7654596b": 40,
+  "agronholm__exceptiongroup.0b4f4937": 40,
+  "cknd__stackprinter.219fcc52": 40,
+  "jaraco__inflect.c079a96a": 40,
+  "oauthlib__oauthlib.1fd52536": 40,
+  "Suor__funcy.207a7810": 40
+ },
+ "swe_images_not_in_manifest": [],
+ "manifest_verified_total": [
+  19,
+  19
+ ],
+ "swe_f2p_dist": {
+  "min": 1,
+  "median": 5,
+  "p90": 48.0,
+  "max": 2732,
+  "mean": 19.42,
+  "n": 751
+ },
+ "swe_p2p_dist": {
+  "min": 0,
+  "median": 197,
+  "p90": 2093.0,
+  "max": 5058,
+  "mean": 567.09,
+  "n": 751
+ },
+ "swe_zero_f2p": [],
+ "swe_zero_p2p": [
+  "Knio__dominate.9082227e.pr_187"
+ ],
+ "swe_p2p_gt30": 660,
+ "swe_nf2p_np2p_match": 751,
+ "swe_gold_diffgit": 751,
+ "swe_gold_nonempty": 751,
+ "swe_patch_direction": {
+  "fix": 751
+ },
+ "swe_gold_gate_hits": 47,
+ "swe_gold_gate_hits_by_repo": {
+  "luozhouyang__python-string-similarity": 7,
+  "jaraco__inflect": 40
+ },
+ "swe_gold_gate_reasons_sample": {
+  "luozhouyang__python-string-similarity.115acaac.func_pm_ctrl_shuffle__ni1hji13": [
+   [
+    "strsimpy/jaccard_test.py",
+    true,
+    true
+   ]
+  ],
+  "luozhouyang__python-string-similarity.115acaac.func_basic__ujspq4ne": [
+   [
+    "strsimpy/overlap_coefficient_test.py",
+    true,
+    true
+   ]
+  ],
+  "jaraco__inflect.c079a96a.func_basic__cey00xv0": [
+   [
+    "inflect/__init__.py",
+    true,
+    false
+   ]
+  ]
+ },
+ "swe_gold_gate_reason_breakdown": {
+  "in_test_ids": 47
+ },
+ "inflect_n": 40,
+ "inflect_f2p_sample": [
+  "tests/test_inflections.py::test_inflect_keyword_args",
+  "tests/test_numwords.py::test_loop",
+  "tests/test_numwords.py::test_lines",
+  "tests/test_numwords.py::test_array",
+  "tests/test_numwords.py::test_issue_131"
+ ],
+ "inflect_f2p_inflect_init_count_first": 0,
+ "inflect_p2p_first30_files": {
+  "inflect/__init__.py": 7,
+  "tests/test_an.py": 2,
+  "tests/test_classical_all.py": 1,
+  "tests/test_classical_ancient.py": 1,
+  "tests/test_classical_herd.py": 1,
+  "tests/test_classical_names.py": 1,
+  "tests/test_classical_person.py": 1,
+  "tests/test_classical_zero.py": 1,
+  "tests/test_compounds.py": 9,
+  "tests/test_inflections.py": 6
+ },
+ "inflect_all_f2p_has_init": 11,
+ "inflect_gold_touches_init": 40,
+ "inflect_gate_hit_f2p_only": 11,
+ "pss_n": 40,
+ "pss_gate_hits": [
+  [
+   "luozhouyang__python-string-similarity.115acaac.func_pm_ctrl_shuffle__ni1hji13",
+   [
+    "strsimpy/jaccard_test.py"
+   ]
+  ],
+  [
+   "luozhouyang__python-string-similarity.115acaac.func_basic__ujspq4ne",
+   [
+    "strsimpy/overlap_coefficient_test.py"
+   ]
+  ],
+  [
+   "luozhouyang__python-string-similarity.115acaac.func_basic__rkija2xk",
+   [
+    "strsimpy/overlap_coefficient_test.py"
+   ]
+  ],
+  [
+   "luozhouyang__python-string-similarity.115acaac.combine_file__d9cyukdt",
+   [
+    "strsimpy/overlap_coefficient_test.py"
+   ]
+  ],
+  [
+   "luozhouyang__python-string-similarity.115acaac.func_pm_ctrl_shuffle__380c1d6z",
+   [
+    "strsimpy/cosine_test.py"
+   ]
+  ],
+  [
+   "luozhouyang__python-string-similarity.115acaac.func_basic__gmqgye5z",
+   [
+    "strsimpy/longest_common_subsequence_test.py"
+   ]
+  ],
+  [
+   "luozhouyang__python-string-similarity.115acaac.func_basic__8rg4mwnx",
+   [
+    "strsimpy/ngram_test.py"
+   ]
+  ]
+ ],
+ "swe_basecommit_like": [],
+ "swe_iid_parse_ok": 748,
+ "swe_iid_parse_bad": [
+  "Knio__dominate.9082227e.pr_166",
+  "Knio__dominate.9082227e.pr_184",
+  "Knio__dominate.9082227e.pr_187"
+ ],
+ "swe_bug_kinds": {
+  "combine_file": 393,
+  "func_basic": 160,
+  "combine_module": 123,
+  "func_pm_ctrl_shuffle": 23,
+  "func_pm_ctrl_invert_if": 11,
+  "func_pm_remove_assign": 10,
+  "func_pm_class_rm_funcs": 9,
+  "func_pm_op_swap": 4,
+  "lm_rewrite": 3,
+  "func_pm_class_rm_base": 3,
+  "func_pm_remove_loop": 3,
+  "func_pm_op_change": 2,
+  "func_pm_op_change_const": 2,
+  "func_pm_remove_cond": 2
+ },
+ "swe_phat_vals": {
+  "0.4": 276,
+  "0.75": 159,
+  "0.6": 207,
+  "0.25": 109
+ },
+ "swe_phat_source": {
+  "judge_label_mapped": 751
+ },
+ "swe_band": {
+  "learnable": 751
+ },
+ "swe_judge_x_phat": {
+  "('medium', 0.4, 6)": 276,
+  "('trivial', 0.75, 2)": 159,
+  "('easy', 0.6, 4)": 207,
+  "('hard', 0.25, 8)": 109
+ },
+ "swe_verdict": {
+  "drop": 430,
+  "keep": 319,
+  "fix": 2
+ },
+ "swe_quality_keys": [
+  "artifact_leak",
+  "issue_quality",
+  "ko_translation",
+  "scope_match",
+  "test_alignment"
+ ],
+ "swe_q_artifact_leak": {
+  "blatant": 177,
+  "none": 561,
+  "mild": 13
+ },
+ "swe_q_issue_quality": {
+  "0": 669,
+  "1": 81,
+  "2": 1
+ },
+ "swe_q_ko_translation": {
+  "None": 467,
+  "0": 275,
+  "1": 5,
+  "2": 4
+ },
+ "swe_q_scope_match": {
+  "0": 271,
+  "1": 116,
+  "2": 354,
+  "3": 10
+ },
+ "swe_q_test_alignment": {
+  "0": 337,
+  "1": 174,
+  "unknown": 68,
+  "2": 172
+ },
+ "swe_verdict_x_leak": {
+  "('blatant', 'drop')": 177,
+  "('none', 'keep')": 313,
+  "('none', 'drop')": 246,
+  "('mild', 'drop')": 7,
+  "('none', 'fix')": 2,
+  "('mild', 'keep')": 6
+ },
+ "swe_verdict_x_scope": {
+  "(0, 'drop')": 40,
+  "(1, 'keep')": 90,
+  "(0, 'keep')": 229,
+  "(2, 'drop')": 354,
+  "(1, 'drop')": 26,
+  "(0, 'fix')": 2,
+  "(3, 'drop')": 10
+ },
+ "swe_ko_null_iff_same": 751,
+ "swe_ko_same": 467,
+ "swe_ko_hangul": 284,
+ "swe_ps_len": {
+  "min": 522,
+  "median": 1200,
+  "p90": 1760.0,
+  "max": 2811,
+  "mean": 1258.42,
+  "n": 751
+ },
+ "swe_ps_dup_groups": 1,
+ "swe_gold_dup": 0,
+ "swe_f2p_identical_groups": [
+  91,
+  262
+ ],
+ "swe_context_bucket": {
+  "32768": 351,
+  "65536": 263,
+  "131072": 137
+ },
+ "swe_consts": {
+  "track": {
+   "t15_code_longctx": 751
+  },
+  "data_source": {
+   "t15_repo_patch": 751
+  },
+  "ability": {
+   "swe_patch_longctx": 751
+  },
+  "context_mode": {
+   "multi_file_long_assembly": 751
+  },
+  "subset": {
+   "core": 751
+  },
+  "exec_backend": {
+   "swe_smith": 751
+  },
+  "difficulty_model": {
+   "code_rl_judge_v1": 751
+  }
+ },
+ "swe_sif_sample": "/scratch/rl/docker-env/swe_smith/swesmith.x86_64.pdfminer_1776_pdfminer.six.1a8bd2f7.sif",
+ "swe_sif_basename_match": 751,
+ "swe_npf_match": 751,
+ "swe_gold_paths_subset_buggy": 751,
+ "swe_buggy_chars": {
+  "min": 773,
+  "median": 11740,
+  "p90": 103319.0,
+  "max": 179701,
+  "mean": 29699.06,
+  "n": 751
+ },
+ "swe_buggy_gt105k": 41,
+ "swe_gold_len": {
+  "min": 265,
+  "median": 1491,
+  "p90": 4159.0,
+  "max": 22109,
+  "mean": 2163.02,
+  "n": 751
+ },
+ "swe_gold_nfiles": {
+  "1": 627,
+  "2": 119,
+  "3": 5
+ },
+ "swe_gold_has_index_line": 0,
+ "r2e_test_patch_key": false,
+ "r2e_f2p_total": 6842,
+ "r2e_f2p_with_dcolon": 0,
+ "r2e_p2p_empty": 120,
+ "r2e_backend": {
+  "r2e_gym": 120
+ },
+ "r2e_images": 120,
+ "r2e_repos": [
+  "aiohttp"
+ ],
+ "r2e_images_in_manifest": 0,
+ "r2e_images_in_txt": 120,
+ "r2e_gold_diffgit": 120,
+ "r2e_f2p_dist": {
+  "min": 4,
+  "median": 39.5,
+  "p90": 134.40000000000003,
+  "max": 232,
+  "mean": 57.02,
+  "n": 120
+ },
+ "r2e_verdict": {
+  "keep": 106,
+  "drop": 14
+ },
+ "r2e_phat": {
+  "('easy', 0.6)": 45,
+  "('trivial', 0.75)": 50,
+  "('medium', 0.4)": 18,
+  "('hard', 0.25)": 7
+ },
+ "r2e_patch_direction": {
+  "fix": 120
+ },
+ "r2e_f2p_sample": [
+  "HelpersTests.test_basic_auth",
+  "HelpersTests.test_invalid_formdata_fields",
+  "HelpersTests.test_invalid_formdata_params"
+ ],
+ "r2e_sif_sample": "/scratch/rl/docker-env/r2e_gym/aiohttp_final_dd5b9784e71ba3d4e806ea1020189b401479e977.sif",
+ "unittest_harness": {
+  "function": 2628,
+  "pytest": 2012,
+  "stdio": 1287
+ },
+ "unittest_upstream_x_harness": {
+  "('opencodeinstruct', 'function')": 2501,
+  "('kodcode', 'pytest')": 2012,
+  "('ko-native', 'function')": 127,
+  "('rstar-coder', 'stdio')": 1287
+ },
+ "unittest_lang": {
+  "en": 5800,
+  "ko": 127
+ },
+ "unittest_ref_nonempty": 4640,
+ "unittest_has_reference": 4640,
+ "unittest_ref_nonempty_by_harness": {
+  "function": 2628,
+  "pytest": 2012
+ },
+ "unittest_phat_source": {
+  "measured_pass_at_k(n=2,k=8)": 4824,
+  "measured_pass_at_k(n=1,k=4)": 419,
+  "measured_pass_at_k(n=2,k=16)": 636,
+  "measured_pass_at_k(n=1,k=8)": 48
+ },
+ "unittest_phat_vals": {
+  "0.5": 2200,
+  "0.25": 2459,
+  "0.75": 1048,
+  "0.375": 182,
+  "0.625": 38
+ },
+ "unittest_band": {
+  "learnable": 5927
+ },
+ "unittest_src_x_phat": {
+  "('measured_pass_at_k(n=2,k=8)', 0.5)": 1955,
+  "('measured_pass_at_k(n=1,k=4)', 0.25)": 169,
+  "('measured_pass_at_k(n=2,k=8)', 0.75)": 933,
+  "('measured_pass_at_k(n=2,k=8)', 0.25)": 1936,
+  "('measured_pass_at_k(n=1,k=4)', 0.75)": 84,
+  "('measured_pass_at_k(n=1,k=4)', 0.5)": 166,
+  "('measured_pass_at_k(n=2,k=16)', 0.25)": 324,
+  "('measured_pass_at_k(n=1,k=8)', 0.5)": 5,
+  "('measured_pass_at_k(n=1,k=8)', 0.25)": 30,
+  "('measured_pass_at_k(n=2,k=16)', 0.375)": 170,
+  "('measured_pass_at_k(n=2,k=16)', 0.75)": 31,
+  "('measured_pass_at_k(n=2,k=16)', 0.5)": 74,
+  "('measured_pass_at_k(n=1,k=8)', 0.375)": 12,
+  "('measured_pass_at_k(n=2,k=16)', 0.625)": 37,
+  "('measured_pass_at_k(n=1,k=8)', 0.625)": 1
+ },
+ "unittest_instruction_nonempty": 0,
+ "unittest_entry_nonnull": 2139,
+ "unittest_entry_by_harness": {
+  "pytest": 2012,
+  "function": 127
+ },
+ "unittest_empty_tests": 0,
+ "unittest_empty_statement": 0,
+ "unittest_pytest_len1": [
+  2012,
+  2012
+ ],
+ "unittest_pytest_ntests_eq_deftest": [
+  2012,
+  2012
+ ],
+ "unittest_other_ntests_eq_len": [
+  3915,
+  3915
+ ],
+ "unittest_pytest_ntests_dist": {
+  "min": 3,
+  "median": 6.0,
+  "p90": 8.0,
+  "max": 11,
+  "mean": 6.07,
+  "n": 2012
+ },
+ "unittest_function_ntests_dist": {
+  "min": 3,
+  "median": 9.0,
+  "p90": 10.0,
+  "max": 10,
+  "mean": 8.5,
+  "n": 2628
+ },
+ "unittest_stdio_ntests_dist": {
+  "min": 3,
+  "median": 12,
+  "p90": 12.0,
+  "max": 12,
+  "mean": 11.26,
+  "n": 1287
+ },
+ "unittest_time_limit": {
+  "('function', 10.0, 512)": 2628,
+  "('pytest', 10.0, 512)": 2012,
+  "('stdio', 15.0, 512)": 1287
+ },
+ "unittest_test_keys": {
+  "('function', ('assertion', 'kind'))": 2628,
+  "('pytest', ('assertion', 'kind'))": 2012,
+  "('stdio', ('kind', 'stdin', 'stdout'))": 1287
+ },
+ "unittest_learn_keys": [
+  "instance_id",
+  "exec_backend",
+  "harness",
+  "entry_point",
+  "lang",
+  "p_hat",
+  "p_hat_source",
+  "difficulty_0_10",
+  "difficulty_band",
+  "difficulty_model",
+  "n_tests",
+  "has_reference",
+  "time_limit_s",
+  "memory_mb",
+  "track",
+  "data_source",
+  "ability",
+  "context_mode",
+  "upstream",
+  "subset"
+ ],
+ "unittest_full_keys": [
+  "instance_id",
+  "statement",
+  "instruction",
+  "harness",
+  "entry_point",
+  "tests",
+  "reference_solution",
+  "time_limit_s",
+  "memory_mb"
+ ],
+ "unittest_difficulty_model": {
+  "kexaone_passk_v1": 5927
+ },
+ "unittest_dup_statement": [
+  7,
+  14
+ ],
+ "unittest_dup_reference": [
+  5,
+  11
+ ],
+ "unittest_dup_tests": [
+  52,
+  167
+ ],
+ "unittest_ext_harness": {
+  "function": 9902,
+  "pytest": 6562
+ },
+ "unittest_ext_upstream_x_harness": {
+  "('opencodeinstruct', 'function')": 9082,
+  "('kodcode', 'pytest')": 6562,
+  "('ko-native', 'function')": 820
+ },
+ "unittest_ext_lang": {
+  "en": 15644,
+  "ko": 820
+ },
+ "unittest_ext_ref_nonempty": 16464,
+ "unittest_ext_has_reference": 16464,
+ "unittest_ext_ref_nonempty_by_harness": {
+  "function": 9902,
+  "pytest": 6562
+ },
+ "unittest_ext_phat_source": {
+  "unmeasured": 16464
+ },
+ "unittest_ext_phat_vals": {
+  "None": 16464
+ },
+ "unittest_ext_band": {
+  "unmeasured": 16464
+ },
+ "unittest_ext_src_x_phat": {
+  "('unmeasured', None)": 16464
+ },
+ "unittest_ext_instruction_nonempty": 0,
+ "unittest_ext_entry_nonnull": 7382,
+ "unittest_ext_entry_by_harness": {
+  "pytest": 6562,
+  "function": 820
+ },
+ "unittest_ext_empty_tests": 0,
+ "unittest_ext_empty_statement": 0,
+ "unittest_ext_pytest_len1": [
+  6562,
+  6562
+ ],
+ "unittest_ext_pytest_ntests_eq_deftest": [
+  6562,
+  6562
+ ],
+ "unittest_ext_other_ntests_eq_len": [
+  9902,
+  9902
+ ],
+ "unittest_ext_pytest_ntests_dist": {
+  "min": 3,
+  "median": 6.0,
+  "p90": 8.0,
+  "max": 13,
+  "mean": 6.02,
+  "n": 6562
+ },
+ "unittest_ext_function_ntests_dist": {
+  "min": 3,
+  "median": 10.0,
+  "p90": 10.0,
+  "max": 10,
+  "mean": 8.42,
+  "n": 9902
+ },
+ "unittest_ext_time_limit": {
+  "('function', 10.0, 512)": 9902,
+  "('pytest', 10.0, 512)": 6562
+ },
+ "unittest_ext_test_keys": {
+  "('function', ('assertion', 'kind'))": 9902,
+  "('pytest', ('assertion', 'kind'))": 6562
+ },
+ "unittest_ext_learn_keys": [
+  "instance_id",
+  "exec_backend",
+  "harness",
+  "entry_point",
+  "lang",
+  "p_hat",
+  "p_hat_source",
+  "difficulty_0_10",
+  "difficulty_band",
+  "difficulty_model",
+  "n_tests",
+  "has_reference",
+  "time_limit_s",
+  "memory_mb",
+  "track",
+  "data_source",
+  "ability",
+  "context_mode",
+  "upstream",
+  "subset"
+ ],
+ "unittest_ext_full_keys": [
+  "instance_id",
+  "statement",
+  "instruction",
+  "harness",
+  "entry_point",
+  "tests",
+  "reference_solution",
+  "time_limit_s",
+  "memory_mb"
+ ],
+ "unittest_ext_difficulty_model": {
+  "None": 16464
+ },
+ "unittest_ext_dup_statement": [
+  5,
+  11
+ ],
+ "unittest_ext_dup_reference": [
+  20,
+  41
+ ],
+ "unittest_ext_dup_tests": [
+  250,
+  701
+ ],
+ "ext_stmt_in_core": 6,
+ "ext_ref_in_core": 5,
+ "ext_tests_in_core": 276
+}

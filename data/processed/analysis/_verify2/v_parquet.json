@@ -1,0 +1,717 @@
+{
+ "files": [
+  "t15_code_rl_core_train.parquet",
+  "t15_code_rl_core_val.parquet",
+  "t15_code_rl_extended_train.parquet"
+ ],
+ "t15_code_rl_core_train_schema": "data_source: string\nprompt: list<element: struct<role: string, content: string>>\n  child 0, element: struct<role: string, content: string>\n      child 0, role: string\n      child 1, content: string\nability: string\nreward_model: struct<ground_truth: string, style: string>\n  child 0, ground_truth: string\n  child 1, style: string\nextra_info: struct<index: string, split: string, task_tag: string, rubric_profile: string, rubrics: list<element (... 444 chars omitted)\n  child 0, index: string\n  child 1, split: string\n  child 2, task_tag: string\n  child 3, rubric_profile: string\n  child 4, rubrics: list<element: struct<criterion: string, points: double, tags: struct<judge: bool, inject: bool, scaf (... 72 chars omitted)\n      child 0, element: struct<criterion: string, points: double, tags: struct<judge: bool, inject: bool, scaffold_rank: int (... 57 chars omitted)\n          child 0, criterion: string\n          child 1, points: double\n          child 2, tags: struct<judge: bool, inject: bool, scaffold_rank: int64, scaffold_kind: string, verify: string, rewar (... 8 chars omitted)\n              child 0, judge: bool\n              child 1, inject: bool\n              child 2, scaffold_rank: int64\n              child 3, scaffold_kind: string\n              child 4, verify: string\n              child 5, reward: bool\n  child 5, variant_type: string\n  child 6, instance_id: string\n  child 7, exec_backend: string\n  child 8, harness: string\n  child 9, p_hat: double\n  child 10, p_hat_source: string\n  child 11, difficulty_0_10: int64\n  child 12, difficulty_band: string\n  child 13, n_f2p: int64\n  child 14, n_p2p: int64\n  child 15, n_tests: int64\n  child 16, context_bucket: int64\n  child 17, lang: string\n  child 18, image_name: string\n  child 19, repo: string\n_source_meta: struct<dataset: string, variant_type: string>\n  child 0, dataset: string\n  child 1, variant_type: string",
+ "t15_code_rl_core_train_created_by": "parquet-cpp-arrow version 25.0.1",
+ "t15_code_rl_core_train_row_groups": 102,
+ "t15_code_rl_core_train_rows": 6516,
+ "t15_code_rl_core_train_data_source": {
+  "t15_repo_patch": 735,
+  "t15_unittest_impl": 5781
+ },
+ "t15_code_rl_core_train_variant": {
+  "swe_64k": 258,
+  "swe_32k": 344,
+  "swe_128k": 133,
+  "ut_function": 2563,
+  "ut_pytest": 1963,
+  "ut_stdio": 1255
+ },
+ "t15_code_rl_core_train_split": {
+  "train": 6516
+ },
+ "t15_code_rl_core_train_style": {
+  "rule": 6516
+ },
+ "t15_code_rl_core_train_ability": {
+  "swe_patch_longctx": 735,
+  "code_impl_unittest": 5781
+ },
+ "t15_code_rl_core_train_task_tag": {
+  "('code', 'code')": 6516
+ },
+ "t15_code_rl_core_train_srcmeta": {
+  "swe_smith": 735,
+  "kexaone_pool": 5781
+ },
+ "t15_code_rl_core_train_gt_eq_iid_eq_index": 6516,
+ "t15_code_rl_core_train_nmsgs": {
+  "2": 6516
+ },
+ "t15_code_rl_core_train_roles": {
+  "('system', 'user')": 6516
+ },
+ "t15_code_rl_core_train_empty_msgs": 0,
+ "t15_code_rl_core_train_empty_prompt": 0,
+ "t15_code_rl_core_train_join_missing": 0,
+ "t15_code_rl_core_train_joined_by_tag": {
+  "t15_code_swesmith": 735,
+  "t15_code_unittest": 5781
+ },
+ "t15_code_rl_core_train_extra_info_mismatch": {
+  "harness": 735,
+  "lang": 735,
+  "image_name": 5781
+ },
+ "t15_code_rl_core_train_ut_image_repo": {
+  "('t15_unittest.sif', '', 0, 0)": 5781
+ },
+ "t15_code_rl_core_train_ut_user_eq_statement": [
+  5781,
+  5781
+ ],
+ "t15_code_rl_core_train_ut_entry_rows": 2089,
+ "t15_code_rl_core_train_ut_entry_absent_from_prompt": 1779,
+ "t15_code_rl_core_train_ut_sys_variants": {
+  "You are an expert programmer. Solve the problem and reply with a single ```python code block containing the complete solution.": 5781
+ },
+ "t15_code_rl_core_train_rubric_n": {
+  "6": 2824,
+  "5": 3692
+ },
+ "t15_code_rl_core_train_rubric_tags": {
+  "(False, False, True)": 35404
+ },
+ "t15_code_rl_core_train_rubric_define_names_rows": 2089,
+ "t15_code_rl_core_train_len_all": {
+  "min": 222,
+  "median": 765.5,
+  "p75": 1046.0,
+  "p90": 90644.5,
+  "p99": 457293.50000000343,
+  "max": 562282,
+  "n": 6516
+ },
+ "t15_code_rl_core_train_len_t15_unittest_impl": {
+  "min": 222,
+  "median": 729,
+  "p75": 916.0,
+  "p90": 1149.0,
+  "p99": 1638.199999999999,
+  "max": 3984,
+  "n": 5781
+ },
+ "t15_code_rl_core_train_len_t15_repo_patch": {
+  "min": 75400,
+  "median": 137979,
+  "p75": 261995.0,
+  "p90": 439952.60000000003,
+  "p99": 550540.04,
+  "max": 562282,
+  "n": 735
+ },
+ "t15_code_rl_core_train_gt30k_tok": 550,
+ "t15_code_rl_core_train_gt32768_tok": 482,
+ "t15_code_rl_core_train_gt30k_by_variant": {
+  "swe_64k": 258,
+  "swe_32k": 159,
+  "swe_128k": 133
+ },
+ "t15_code_rl_core_train_gt32768_by_variant": {
+  "swe_64k": 258,
+  "swe_32k": 91,
+  "swe_128k": 133
+ },
+ "t15_code_rl_core_train_len_swe_32k": {
+  "min": 75400,
+  "median": 99773.5,
+  "p75": 115270.5,
+  "p90": 124859.19999999998,
+  "p99": 135030.83,
+  "max": 140081,
+  "n": 344
+ },
+ "t15_code_rl_core_train_len_swe_64k": {
+  "min": 136457,
+  "median": 230286.0,
+  "p75": 252997.25,
+  "p90": 267623.9,
+  "p99": 286140.58,
+  "max": 286376,
+  "n": 258
+ },
+ "t15_code_rl_core_train_len_swe_128k": {
+  "min": 261058,
+  "median": 449312,
+  "p75": 533366.0,
+  "p90": 549032.2,
+  "p99": 558996.92,
+  "max": 562282,
+  "n": 133
+ },
+ "t15_code_rl_core_train_swe_verdict": {
+  "keep": 312,
+  "drop": 421,
+  "fix": 2
+ },
+ "t15_code_rl_core_train_swe_sys_search_replace": 735,
+ "t15_code_rl_core_train_swe_user_diff_block": 735,
+ "t15_code_rl_core_train_swe_user_tail_search_replace": 0,
+ "t15_code_rl_core_train_swe_sys_variants": 1,
+ "t15_code_rl_core_train_swe_sys_len": 805,
+ "t15_code_rl_core_train_swe_sys_text": "You are an expert software engineer. You are given a GitHub issue and a snapshot of the repository the issue belongs to. Most files in the snapshot are unrelated to the issue; first locate the code that causes the problem, then fix it.\n\nFinish your reply with your final answer in exactly this format — one or more edit blocks:\n\n<solution>\n### path/to/file.py\n<<<<<<< SEARCH\nexact lines copied from the current file\n=======\nreplacement lines\n>>>>>>> REPLACE\n</solution>\n\nRules for edit blocks:\n- The SEARCH text must match the current file content exactly (including indentation).\n- Keep each SEARCH section minimal but unambiguous.\n- Use one block per contiguous change; multiple blocks are allowed, including for the same file.\n- Only edit files shown in the repository snapshot. Do not edit test files.",
+ "t15_code_rl_core_train_swe_tail_en": "rns the correct value.\"\"\"\n    application.result_count = result_count\n    application.catastrophic_failure = catastrophic\n    application.options = options(exit_zero=exit_zero)\n\n    assert application.exit_code() == value\n\n```\n\n[FILE] tests/unit/plugins/__init__.py\n```python\n\n```\n\n# Task\nFix the issue by editing the repository files. Reply with a single unified diff\ninside a ```diff code block. Use paths relative to the repository root\n(`--- a/<path>` / `+++ b/<path>`). Do not modify test files.",
+ "t15_code_rl_core_train_swe_tail_ko": "al(f3.frame_id, 0x400)\n        f4 = next(frame_iter)\n        self.assertEqual(f4.frame_id, 0x300)\n        f5 = next(frame_iter)\n        self.assertEqual(f5.frame_id, 0x500)\n        f6 = next(frame_iter)\n        self.assertEqual(f6.frame_id, 0x18EFC034)\n\n```\n\n# Task\n위 이슈를 저장소 파일을 수정해 해결하세요. 답은 ```diff 코드블록 안에 unified diff\n하나로 작성합니다. 경로는 저장소 루트 기준(`--- a/<경로>` / `+++ b/<경로>`)으로 쓰고,\n테스트 파일은 수정하지 마세요.",
+ "t15_code_rl_core_train_swe_repos": [
+  "swesmith/Cog-Creators__Red-DiscordBot.33e0eac7",
+  "swesmith/Knio__dominate.9082227e",
+  "swesmith/PyCQA__flake8.cf1542ce",
+  "swesmith/Suor__funcy.207a7810",
+  "swesmith/agronholm__exceptiongroup.0b4f4937",
+  "swesmith/agronholm__typeguard.b6a7e438",
+  "swesmith/bottlepy__bottle.a8dfef30",
+  "swesmith/cantools__cantools.0c6a7871",
+  "swesmith/cknd__stackprinter.219fcc52",
+  "swesmith/jaraco__inflect.c079a96a",
+  "swesmith/jd__tenacity.0d40e76f",
+  "swesmith/joke2k__faker.8b401a7d",
+  "swesmith/luozhouyang__python-string-similarity.115acaac",
+  "swesmith/mahmoud__boltons.3bfcfdd0",
+  "swesmith/oauthlib__oauthlib.1fd52536",
+  "swesmith/pdfminer__pdfminer.six.1a8bd2f7",
+  "swesmith/pudo__dataset.5c2dc8d3",
+  "swesmith/pygments__pygments.27649ebb",
+  "swesmith/pyupio__safety.7654596b"
+ ],
+ "t15_code_rl_core_train_swe_rubric5": [
+  "Make these currently failing tests pass: test_be_cdd_add, test_be_example_cdd, test_be_example_cdd_repr.",
+  "Locate the root cause first, then make the smallest edit that fixes it.",
+  "Handle the boundary conditions the issue describes, not just the happy path.",
+  "Do not break any test that currently passes.",
+  "Reply with one unified diff inside a ```diff block.",
+  "Change only what the issue requires; no refactoring or reformatting."
+ ],
+ "t15_code_rl_core_train_swe_snapshot_nfiles": {
+  "min": 5,
+  "median": 22,
+  "p75": 35.0,
+  "p90": 46.60000000000002,
+  "p99": 85.9799999999999,
+  "max": 98,
+  "n": 735
+ },
+ "t15_code_rl_core_train_swe_f2p_shown": 731,
+ "t15_code_rl_core_train_swe_f2p_not_shown": [
+  "cantools__cantools.0c6a7871.combine_file__1n52hkra",
+  "pygments__pygments.27649ebb.combine_file__4m8o66cm",
+  "cantools__cantools.0c6a7871.combine_file__2uo4gs8y",
+  "pygments__pygments.27649ebb.combine_file__10iyw9d8"
+ ],
+ "t15_code_rl_core_train_swe_gold_in_snapshot": 735,
+ "t15_code_rl_core_train_swe_any_test_in_snapshot": 734,
+ "t15_code_rl_core_train_swe_user_issue_is_ko": 278,
+ "t15_code_rl_core_train_swe_user_issue_is_en": 457,
+ "t15_code_rl_core_train_swe_lang": {
+  "ko": 278,
+  "en": 457
+ },
+ "t15_code_rl_core_train_swe_shortest": [
+  75400,
+  "luozhouyang__python-string-similarity.115acaac.func_pm_class_rm_funcs__hv4o2all",
+  "swe_32k"
+ ],
+ "t15_code_rl_core_val_schema": "data_source: string\nprompt: list<element: struct<role: string, content: string>>\n  child 0, element: struct<role: string, content: string>\n      child 0, role: string\n      child 1, content: string\nability: string\nreward_model: struct<ground_truth: string, style: string>\n  child 0, ground_truth: string\n  child 1, style: string\nextra_info: struct<index: string, split: string, task_tag: string, rubric_profile: string, rubrics: list<element (... 444 chars omitted)\n  child 0, index: string\n  child 1, split: string\n  child 2, task_tag: string\n  child 3, rubric_profile: string\n  child 4, rubrics: list<element: struct<criterion: string, points: double, tags: struct<judge: bool, inject: bool, scaf (... 72 chars omitted)\n      child 0, element: struct<criterion: string, points: double, tags: struct<judge: bool, inject: bool, scaffold_rank: int (... 57 chars omitted)\n          child 0, criterion: string\n          child 1, points: double\n          child 2, tags: struct<judge: bool, inject: bool, scaffold_rank: int64, scaffold_kind: string, verify: string, rewar (... 8 chars omitted)\n              child 0, judge: bool\n              child 1, inject: bool\n              child 2, scaffold_rank: int64\n              child 3, scaffold_kind: string\n              child 4, verify: string\n              child 5, reward: bool\n  child 5, variant_type: string\n  child 6, instance_id: string\n  child 7, exec_backend: string\n  child 8, harness: string\n  child 9, p_hat: double\n  child 10, p_hat_source: string\n  child 11, difficulty_0_10: int64\n  child 12, difficulty_band: string\n  child 13, n_f2p: int64\n  child 14, n_p2p: int64\n  child 15, n_tests: int64\n  child 16, context_bucket: int64\n  child 17, lang: string\n  child 18, image_name: string\n  child 19, repo: string\n_source_meta: struct<dataset: string, variant_type: string>\n  child 0, dataset: string\n  child 1, variant_type: string",
+ "t15_code_rl_core_val_created_by": "parquet-cpp-arrow version 25.0.1",
+ "t15_code_rl_core_val_row_groups": 3,
+ "t15_code_rl_core_val_rows": 162,
+ "t15_code_rl_core_val_data_source": {
+  "t15_repo_patch": 16,
+  "t15_unittest_impl": 146
+ },
+ "t15_code_rl_core_val_variant": {
+  "swe_32k": 7,
+  "swe_64k": 5,
+  "swe_128k": 4,
+  "ut_function": 65,
+  "ut_pytest": 49,
+  "ut_stdio": 32
+ },
+ "t15_code_rl_core_val_split": {
+  "validation": 162
+ },
+ "t15_code_rl_core_val_style": {
+  "rule": 162
+ },
+ "t15_code_rl_core_val_ability": {
+  "swe_patch_longctx": 16,
+  "code_impl_unittest": 146
+ },
+ "t15_code_rl_core_val_task_tag": {
+  "('code', 'code')": 162
+ },
+ "t15_code_rl_core_val_srcmeta": {
+  "swe_smith": 16,
+  "kexaone_pool": 146
+ },
+ "t15_code_rl_core_val_gt_eq_iid_eq_index": 162,
+ "t15_code_rl_core_val_nmsgs": {
+  "2": 162
+ },
+ "t15_code_rl_core_val_roles": {
+  "('system', 'user')": 162
+ },
+ "t15_code_rl_core_val_empty_msgs": 0,
+ "t15_code_rl_core_val_empty_prompt": 0,
+ "t15_code_rl_core_val_join_missing": 0,
+ "t15_code_rl_core_val_joined_by_tag": {
+  "t15_code_swesmith": 16,
+  "t15_code_unittest": 146
+ },
+ "t15_code_rl_core_val_extra_info_mismatch": {
+  "harness": 16,
+  "lang": 16,
+  "image_name": 146
+ },
+ "t15_code_rl_core_val_ut_image_repo": {
+  "('t15_unittest.sif', '', 0, 0)": 146
+ },
+ "t15_code_rl_core_val_ut_user_eq_statement": [
+  146,
+  146
+ ],
+ "t15_code_rl_core_val_ut_entry_rows": 50,
+ "t15_code_rl_core_val_ut_entry_absent_from_prompt": 42,
+ "t15_code_rl_core_val_ut_sys_variants": {
+  "You are an expert programmer. Solve the problem and reply with a single ```python code block containing the complete solution.": 146
+ },
+ "t15_code_rl_core_val_rubric_n": {
+  "6": 66,
+  "5": 96
+ },
+ "t15_code_rl_core_val_rubric_tags": {
+  "(False, False, True)": 876
+ },
+ "t15_code_rl_core_val_rubric_define_names_rows": 50,
+ "t15_code_rl_core_val_len_all": {
+  "min": 335,
+  "median": 796.0,
+  "p75": 1039.25,
+  "p90": 1622.9,
+  "p99": 365676.3799999985,
+  "max": 443715,
+  "n": 162
+ },
+ "t15_code_rl_core_val_len_t15_unittest_impl": {
+  "min": 335,
+  "median": 742.5,
+  "p75": 956.5,
+  "p90": 1157.5,
+  "p99": 1607.6000000000004,
+  "max": 1623,
+  "n": 146
+ },
+ "t15_code_rl_core_val_len_t15_repo_patch": {
+  "min": 77189,
+  "median": 173265.0,
+  "p75": 295209.25,
+  "p90": 377605.0,
+  "p99": 441931.65,
+  "max": 443715,
+  "n": 16
+ },
+ "t15_code_rl_core_val_gt30k_tok": 10,
+ "t15_code_rl_core_val_gt32768_tok": 9,
+ "t15_code_rl_core_val_gt30k_by_variant": {
+  "swe_32k": 1,
+  "swe_64k": 5,
+  "swe_128k": 4
+ },
+ "t15_code_rl_core_val_gt32768_by_variant": {
+  "swe_64k": 5,
+  "swe_128k": 4
+ },
+ "t15_code_rl_core_val_len_swe_32k": {
+  "min": 77189,
+  "median": 89572,
+  "p75": 91270.0,
+  "p90": 98802.0,
+  "p99": 108737.99999999999,
+  "max": 109842,
+  "n": 7
+ },
+ "t15_code_rl_core_val_len_swe_64k": {
+  "min": 159154,
+  "median": 249165,
+  "p75": 268324.0,
+  "p90": 278881.0,
+  "p99": 285215.2,
+  "max": 285919,
+  "n": 5
+ },
+ "t15_code_rl_core_val_len_swe_128k": {
+  "min": 323080,
+  "median": 377605.0,
+  "p75": 434798.25,
+  "p90": 440148.3,
+  "p99": 443358.33,
+  "max": 443715,
+  "n": 4
+ },
+ "t15_code_rl_core_val_swe_verdict": {
+  "drop": 9,
+  "keep": 7
+ },
+ "t15_code_rl_core_val_swe_sys_search_replace": 16,
+ "t15_code_rl_core_val_swe_user_diff_block": 16,
+ "t15_code_rl_core_val_swe_user_tail_search_replace": 0,
+ "t15_code_rl_core_val_swe_sys_variants": 1,
+ "t15_code_rl_core_val_swe_sys_len": 805,
+ "t15_code_rl_core_val_swe_sys_text": "You are an expert software engineer. You are given a GitHub issue and a snapshot of the repository the issue belongs to. Most files in the snapshot are unrelated to the issue; first locate the code that causes the problem, then fix it.\n\nFinish your reply with your final answer in exactly this format — one or more edit blocks:\n\n<solution>\n### path/to/file.py\n<<<<<<< SEARCH\nexact lines copied from the current file\n=======\nreplacement lines\n>>>>>>> REPLACE\n</solution>\n\nRules for edit blocks:\n- The SEARCH text must match the current file content exactly (including indentation).\n- Keep each SEARCH section minimal but unambiguous.\n- Use one block per contiguous change; multiple blocks are allowed, including for the same file.\n- Only edit files shown in the repository snapshot. Do not edit test files.",
+ "t15_code_rl_core_val_swe_tail_en": "c in iter(data):\n            i = (i + 1) % 256\n            j = (j + s[i]) % 256\n            (s[i], s[j]) = (s[j], s[i])\n            k = s[(s[i] + s[j]) % 256]\n            r += bytes((c ^ k,))\n        (self.i, self.j) = (i, j)\n        return r\n\n    encrypt = decrypt = process\n\n```\n\n# Task\nFix the issue by editing the repository files. Reply with a single unified diff\ninside a ```diff code block. Use paths relative to the repository root\n(`--- a/<path>` / `+++ b/<path>`). Do not modify test files.",
+ "t15_code_rl_core_val_swe_tail_ko": "ate.set_result(result)\n            elif isinstance(do, DoSleep):\n                retry_state.prepare_for_next_attempt()\n                yield self.sleep(do)\n            else:\n                raise gen.Return(do)\n\n```\n\n[FILE] tests/__init__.py\n```python\n\n```\n\n# Task\n위 이슈를 저장소 파일을 수정해 해결하세요. 답은 ```diff 코드블록 안에 unified diff\n하나로 작성합니다. 경로는 저장소 루트 기준(`--- a/<경로>` / `+++ b/<경로>`)으로 쓰고,\n테스트 파일은 수정하지 마세요.",
+ "t15_code_rl_core_val_swe_repos": [
+  "swesmith/Cog-Creators__Red-DiscordBot.33e0eac7",
+  "swesmith/Knio__dominate.9082227e",
+  "swesmith/PyCQA__flake8.cf1542ce",
+  "swesmith/agronholm__typeguard.b6a7e438",
+  "swesmith/bottlepy__bottle.a8dfef30",
+  "swesmith/jaraco__inflect.c079a96a",
+  "swesmith/jd__tenacity.0d40e76f",
+  "swesmith/joke2k__faker.8b401a7d",
+  "swesmith/luozhouyang__python-string-similarity.115acaac",
+  "swesmith/pdfminer__pdfminer.six.1a8bd2f7"
+ ],
+ "t15_code_rl_core_val_swe_rubric5": [
+  "Make these currently failing tests pass: test_ascii85decode, test_asciihexdecode.",
+  "Locate the root cause first, then make the smallest edit that fixes it.",
+  "Handle the boundary conditions the issue describes, not just the happy path.",
+  "Do not break any test that currently passes.",
+  "Reply with one unified diff inside a ```diff block.",
+  "Change only what the issue requires; no refactoring or reformatting."
+ ],
+ "t15_code_rl_core_val_swe_snapshot_nfiles": {
+  "min": 18,
+  "median": 32.0,
+  "p75": 40.75,
+  "p90": 68.5,
+  "p99": 77.0,
+  "max": 77,
+  "n": 16
+ },
+ "t15_code_rl_core_val_swe_f2p_shown": 16,
+ "t15_code_rl_core_val_swe_f2p_not_shown": [],
+ "t15_code_rl_core_val_swe_gold_in_snapshot": 16,
+ "t15_code_rl_core_val_swe_any_test_in_snapshot": 16,
+ "t15_code_rl_core_val_swe_user_issue_is_ko": 6,
+ "t15_code_rl_core_val_swe_user_issue_is_en": 10,
+ "t15_code_rl_core_val_swe_lang": {
+  "en": 10,
+  "ko": 6
+ },
+ "t15_code_rl_core_val_swe_shortest": [
+  77189,
+  "luozhouyang__python-string-similarity.115acaac.func_pm_class_rm_funcs__05aaiis6",
+  "swe_32k"
+ ],
+ "t15_code_rl_extended_train_schema": "data_source: string\nprompt: list<element: struct<role: string, content: string>>\n  child 0, element: struct<role: string, content: string>\n      child 0, role: string\n      child 1, content: string\nability: string\nreward_model: struct<ground_truth: string, style: string>\n  child 0, ground_truth: string\n  child 1, style: string\nextra_info: struct<index: string, split: string, task_tag: string, rubric_profile: string, rubrics: list<element (... 444 chars omitted)\n  child 0, index: string\n  child 1, split: string\n  child 2, task_tag: string\n  child 3, rubric_profile: string\n  child 4, rubrics: list<element: struct<criterion: string, points: double, tags: struct<judge: bool, inject: bool, scaf (... 72 chars omitted)\n      child 0, element: struct<criterion: string, points: double, tags: struct<judge: bool, inject: bool, scaffold_rank: int (... 57 chars omitted)\n          child 0, criterion: string\n          child 1, points: double\n          child 2, tags: struct<judge: bool, inject: bool, scaffold_rank: int64, scaffold_kind: string, verify: string, rewar (... 8 chars omitted)\n              child 0, judge: bool\n              child 1, inject: bool\n              child 2, scaffold_rank: int64\n              child 3, scaffold_kind: string\n              child 4, verify: string\n              child 5, reward: bool\n  child 5, variant_type: string\n  child 6, instance_id: string\n  child 7, exec_backend: string\n  child 8, harness: string\n  child 9, p_hat: double\n  child 10, p_hat_source: string\n  child 11, difficulty_0_10: int64\n  child 12, difficulty_band: string\n  child 13, n_f2p: int64\n  child 14, n_p2p: int64\n  child 15, n_tests: int64\n  child 16, context_bucket: int64\n  child 17, lang: string\n  child 18, image_name: string\n  child 19, repo: string\n_source_meta: struct<dataset: string, variant_type: string>\n  child 0, dataset: string\n  child 1, variant_type: string",
+ "t15_code_rl_extended_train_created_by": "parquet-cpp-arrow version 25.0.1",
+ "t15_code_rl_extended_train_row_groups": 258,
+ "t15_code_rl_extended_train_rows": 16464,
+ "t15_code_rl_extended_train_data_source": {
+  "t15_unittest_impl": 16464
+ },
+ "t15_code_rl_extended_train_variant": {
+  "ut_function": 9902,
+  "ut_pytest": 6562
+ },
+ "t15_code_rl_extended_train_split": {
+  "train": 16464
+ },
+ "t15_code_rl_extended_train_style": {
+  "rule": 16464
+ },
+ "t15_code_rl_extended_train_ability": {
+  "code_impl_unittest": 16464
+ },
+ "t15_code_rl_extended_train_task_tag": {
+  "('code', 'code')": 16464
+ },
+ "t15_code_rl_extended_train_srcmeta": {
+  "kexaone_pool_ext": 16464
+ },
+ "t15_code_rl_extended_train_gt_eq_iid_eq_index": 16464,
+ "t15_code_rl_extended_train_nmsgs": {
+  "2": 16464
+ },
+ "t15_code_rl_extended_train_roles": {
+  "('system', 'user')": 16464
+ },
+ "t15_code_rl_extended_train_empty_msgs": 0,
+ "t15_code_rl_extended_train_empty_prompt": 0,
+ "t15_code_rl_extended_train_join_missing": 0,
+ "t15_code_rl_extended_train_joined_by_tag": {
+  "t15_code_unittest_ext": 16464
+ },
+ "t15_code_rl_extended_train_extra_info_mismatch": {
+  "image_name": 16464
+ },
+ "t15_code_rl_extended_train_ut_image_repo": {
+  "('t15_unittest.sif', '', 0, 0)": 16464
+ },
+ "t15_code_rl_extended_train_ut_user_eq_statement": [
+  16464,
+  16464
+ ],
+ "t15_code_rl_extended_train_ut_entry_rows": 7382,
+ "t15_code_rl_extended_train_ut_entry_absent_from_prompt": 6141,
+ "t15_code_rl_extended_train_ut_sys_variants": {
+  "You are an expert programmer. Solve the problem and reply with a single ```python code block containing the complete solution.": 16464
+ },
+ "t15_code_rl_extended_train_rubric_n": {
+  "5": 9082,
+  "6": 7382
+ },
+ "t15_code_rl_extended_train_rubric_tags": {
+  "(False, False, True)": 89702
+ },
+ "t15_code_rl_extended_train_rubric_define_names_rows": 7382,
+ "t15_code_rl_extended_train_len_all": {
+  "min": 212,
+  "median": 684.0,
+  "p75": 851.0,
+  "p90": 1061.0,
+  "p99": 1577.739999999998,
+  "max": 2511,
+  "n": 16464
+ },
+ "t15_code_rl_extended_train_len_t15_unittest_impl": {
+  "min": 212,
+  "median": 684.0,
+  "p75": 851.0,
+  "p90": 1061.0,
+  "p99": 1577.739999999998,
+  "max": 2511,
+  "n": 16464
+ },
+ "t15_code_rl_extended_train_gt30k_tok": 0,
+ "t15_code_rl_extended_train_gt32768_tok": 0,
+ "t15_code_rl_extended_train_gt30k_by_variant": {},
+ "t15_code_rl_extended_train_gt32768_by_variant": {},
+ "overlap_train_val": 0,
+ "overlap_train_ext": 0,
+ "overlap_val_ext": 0,
+ "val_frac_core": 0.0243,
+ "val_frac_swe": 0.0213,
+ "val_frac_ut": 0.0246,
+ "val_swe_repos": 10,
+ "val_swe_repos_in_train": 10,
+ "index_not_in_parquet": {
+  "t15_code_r2e": 120
+ },
+ "identical_prompt_groups": 13,
+ "identical_prompt_groups_detail": [
+  [
+   [
+    "t15_code_rl_core_train",
+    "opencodeinstruct-0d0e09bba9a9"
+   ],
+   [
+    "t15_code_rl_core_train",
+    "opencodeinstruct-3c2898915911"
+   ]
+  ],
+  [
+   [
+    "t15_code_rl_core_train",
+    "opencodeinstruct-ad713dccf658"
+   ],
+   [
+    "t15_code_rl_core_train",
+    "opencodeinstruct-af89fd636b8d"
+   ]
+  ],
+  [
+   [
+    "t15_code_rl_core_train",
+    "opencodeinstruct-3cb98fee76cc"
+   ],
+   [
+    "t15_code_rl_core_train",
+    "opencodeinstruct-93bdded6810c"
+   ]
+  ],
+  [
+   [
+    "t15_code_rl_core_train",
+    "opencodeinstruct-9dc3d6cad277"
+   ],
+   [
+    "t15_code_rl_extended_train",
+    "opencodeinstruct-88162438200b"
+   ]
+  ],
+  [
+   [
+    "t15_code_rl_core_train",
+    "opencodeinstruct-1e4edd44078b"
+   ],
+   [
+    "t15_code_rl_core_train",
+    "opencodeinstruct-177a03c799ea"
+   ]
+  ],
+  [
+   [
+    "t15_code_rl_core_train",
+    "opencodeinstruct-ca832f659892"
+   ],
+   [
+    "t15_code_rl_extended_train",
+    "opencodeinstruct-34dd8517835b"
+   ]
+  ],
+  [
+   [
+    "t15_code_rl_core_train",
+    "opencodeinstruct-2da3f67cca30"
+   ],
+   [
+    "t15_code_rl_core_val",
+    "opencodeinstruct-355ff4c96430"
+   ],
+   [
+    "t15_code_rl_extended_train",
+    "opencodeinstruct-22aff0155a0d"
+   ],
+   [
+    "t15_code_rl_extended_train",
+    "opencodeinstruct-1eaa8a612c11"
+   ]
+  ],
+  [
+   [
+    "t15_code_rl_core_train",
+    "opencodeinstruct-8f93a81fdc10"
+   ],
+   [
+    "t15_code_rl_extended_train",
+    "opencodeinstruct-3d23a0fcf8c1"
+   ]
+  ],
+  [
+   [
+    "t15_code_rl_core_train",
+    "opencodeinstruct-9aef62e8cb10"
+   ],
+   [
+    "t15_code_rl_extended_train",
+    "opencodeinstruct-2705551b9b28"
+   ]
+  ],
+  [
+   [
+    "t15_code_rl_extended_train",
+    "opencodeinstruct-384c40f052e6"
+   ],
+   [
+    "t15_code_rl_extended_train",
+    "opencodeinstruct-1e254ee7c178"
+   ],
+   [
+    "t15_code_rl_extended_train",
+    "opencodeinstruct-8eac1038a5c3"
+   ]
+  ],
+  [
+   [
+    "t15_code_rl_extended_train",
+    "opencodeinstruct-37910ab85df9"
+   ],
+   [
+    "t15_code_rl_extended_train",
+    "opencodeinstruct-fb0829291e97"
+   ]
+  ],
+  [
+   [
+    "t15_code_rl_extended_train",
+    "opencodeinstruct-1d34249717e5"
+   ],
+   [
+    "t15_code_rl_extended_train",
+    "opencodeinstruct-684c9264dc07"
+   ]
+  ],
+  [
+   [
+    "t15_code_rl_extended_train",
+    "opencodeinstruct-53b168072a07"
+   ],
+   [
+    "t15_code_rl_extended_train",
+    "opencodeinstruct-016ad5246daa"
+   ]
+  ]
+ ],
+ "identical_prompt_span_types": {
+  "('t15_code_rl_core_train',)": 4,
+  "('t15_code_rl_core_train', 't15_code_rl_extended_train')": 4,
+  "('t15_code_rl_core_train', 't15_code_rl_core_val', 't15_code_rl_extended_train')": 1,
+  "('t15_code_rl_extended_train',)": 4
+ },
+ "val_user_in_train": [
+  [
+   "opencodeinstruct-355ff4c96430",
+   [
+    "opencodeinstruct-2da3f67cca30"
+   ]
+  ]
+ ],
+ "identical_prompt_groups_distinct_tests": [
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   4,
+   3
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   3,
+   3
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   2
+  ]
+ ]
+}
